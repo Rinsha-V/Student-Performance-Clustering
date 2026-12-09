@@ -1,12 +1,12 @@
-# Student Performance Analysis Using Hierarchical Clustering
+Student Performance Analysis Using Hierarchical Clustering
 
-## 📌 Project Overview
+Project Overview
 
 This project focuses on analyzing student performance using **Hierarchical Clustering**, an unsupervised machine learning algorithm.
 
 The main objective is to group students into different performance categories based on their assignment scores and exam scores. By identifying patterns in student performance, this project helps understand the differences between students with varying academic achievements.
 
-## 🎯 Objectives
+Objectives
 
 - Understand the concept of Hierarchical Clustering.
 - Generate and analyze a student performance dataset.
@@ -15,7 +15,7 @@ The main objective is to group students into different performance categories ba
 - Group students into different academic performance categories.
 - Evaluate clustering quality using the Silhouette Score.
 
-## 🛠️ Technologies Used
+Technologies Used
 
 - Python
 - Google Colab / Jupyter Notebook
@@ -26,7 +26,7 @@ The main objective is to group students into different performance categories ba
 - Scikit-learn
 - SciPy
 
-## 📊 Dataset Description
+Dataset Description
 
 This project uses a generated dataset containing 200 student records.
 
@@ -40,7 +40,7 @@ The dataset includes:
 
 Assignment and exam scores are used as the main features for clustering.
 
-## ⚙️ Methodology
+Methodology
 
 1. Import the required Python libraries.
 2. Generate the student performance dataset.
@@ -53,7 +53,7 @@ Assignment and exam scores are used as the main features for clustering.
 9. Visualize the results using scatter plots.
 10. Evaluate the clustering using the Silhouette Score.
 
-## 📈 Student Performance Categories
+Student Performance Categories
 
 The four clusters are interpreted as:
 
@@ -62,7 +62,7 @@ The four clusters are interpreted as:
 - **Good Performance** – Students with good academic scores.
 - **Excellent Performance** – Students with higher academic scores.
 
-## 📉 Visualizations
+Visualizations
 
 The project includes:
 
@@ -72,7 +72,7 @@ The project includes:
 - Student performance clustering visualization.
 - Performance category visualization.
 
-## 🚀 How to Run the Project
+How to Run the Project
 
 1. Download or clone this repository.
 2. Open the Jupyter Notebook in Google Colab or Jupyter Notebook.
@@ -80,7 +80,7 @@ The project includes:
 4. Run the notebook cells in sequence.
 5. Explore the generated visualizations and clustering results.
 
-## 💡 Learning Outcomes
+Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -90,13 +90,5 @@ Through this project, I gained practical experience in:
 - Data preprocessing and feature scaling.
 - Visualizing clusters using dendrograms and scatter plots.
 - Understanding student performance patterns through clustering.
-
-## 👩‍💻 Author
-
-**Rinsha V**
-
-Machine Learning
-
----
 
 *This project was developed as a practical implementation of Unsupervised Machine Learning using Python.*
